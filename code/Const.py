@@ -28,20 +28,26 @@ ENTITY_SPEED = {'Level1Bg0': 0,
 
 
 ENTITY_HEALTH = {'Level1Bg0': 999,
-                 'Level1Bg1': 999,
-                 'Level1Bg2': 999,
-                 'Level1Bg3': 999,
-                 'Level1Bg4': 999,
-                 'Player1': 300,
-                 'Player1Shot': 1,
-                 'Player2': 300,
-                 'Player2Shot': 1,
-                 'Enemy1': 200,
-                 'Enemy1Shot': 1,
-                 'Enemy2': 200,
-                 'Enemy2Shot': 1,
+                'Level1Bg1': 999,
+                'Level1Bg2': 999,
+                'Level1Bg3': 999,
+                'Level1Bg4': 999,
+                'Player1': 300,
+                'Player1Shot': 1,
+                'Player2': 300,
+                'Player2Shot': 1,
+                'Enemy1': 200,
+                'Enemy1Shot': 1,
+                'Enemy2': 200,
+                'Enemy2Shot': 1,
                  }
 
+
+ENTITY_SHOT_DELAY = {'Player1': 20,  # intervalo de criação de Player1Shot quando a tecla de tiro for pressionada
+                    'Player2': 15,
+                    'Enemy1': 100,
+                    'Enemy2': 200,
+                    }
 
 # M
 MENU_OPTION = ("NEW GAME 1P",
