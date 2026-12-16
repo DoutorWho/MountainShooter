@@ -12,7 +12,13 @@ class EntityFactory:
         match entity_name:
             case 'Level1Bg':
                 list_bg = []
-                for i in range(5):
+                for i in range(5): # level1bg images numbers
+                    list_bg.append(Background(f'Level1Bg{i}', position=(0, 0)))
+                    list_bg.append(Background(f'Level1Bg{i}', position=(WIN_WIDTH, 0))) 
+                return list_bg
+            case 'Level2Bg':
+                list_bg = []
+                for i in range(5): # level2bg images numbers
                     list_bg.append(Background(f'Level1Bg{i}', position=(0, 0)))
                     list_bg.append(Background(f'Level1Bg{i}', position=(WIN_WIDTH, 0))) 
                 return list_bg
