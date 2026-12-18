@@ -133,5 +133,5 @@ python main.py
 ---
 
 <div align="center">
-  <sub>Projeto educacional • Inspirado em <a href="[https://github.com/DoutorWho/MountainShooter](https://github.com/DoutorWho/MountainShooter)">DoutorWho/MountainShooter</a></sub>
+  <sub>Projeto educacional • Inspirado em <a href="[https://github.com/borinvini/MountainShooter](https://github.com/borinvini/MountainShooter)">borinvini/MountainShooter</a></sub>
 </div>
