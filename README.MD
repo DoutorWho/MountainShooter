@@ -6,9 +6,10 @@
 *2D shoot 'em up game developed in Python & Pygame*
 
 <p>
-  <img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)" alt="Python" />
-  <img src="[https://img.shields.io/badge/Pygame-2.x-00A86B?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Pygame-2.x-00A86B?style=for-the-badge&logo=python&logoColor=white)" alt="Pygame" />
-  <img src="[https://img.shields.io/badge/UNINTER-Engenharia%20de%20Software-003366?style=for-the-badge](https://img.shields.io/badge/UNINTER-Engenharia%20de%20Software-003366?style=for-the-badge)" alt="UNINTER" />
+  <img src="https://github.com/DoutorWho/MountainShooter/blob/main/public/img/PythonSymbol.png" width="100" height="100" alt="Python" />
+  <img src="https://github.com/DoutorWho/MountainShooter/blob/main/public/img/PygameLogo.png" width="100" height="100" alt="Pygame" />
+   />
+  <img src="https://github.com/DoutorWho/MountainShooter/blob/main/public/img/UninterLogo.png" width="100" height="100" alt="Uninter" />
 </p>
 
 <p>
