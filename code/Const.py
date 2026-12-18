@@ -95,8 +95,8 @@ ENTITY_SCORE = {'Level1Bg0': 0,
 
 ENTITY_SHOT_DELAY = {'Player1': 20,  # intervalo de criação de Player1Shot quando a tecla de tiro for pressionada
                     'Player2': 15,
-                    'Enemy1': 100,
-                    'Enemy2': 200,
+                    'Enemy1': 65,
+                    'Enemy2': 65,
                     }
 
 # M
