@@ -9,7 +9,6 @@
   <img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)" alt="Python" />
   <img src="[https://img.shields.io/badge/Pygame-2.x-00A86B?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Pygame-2.x-00A86B?style=for-the-badge&logo=python&logoColor=white)" alt="Pygame" />
   <img src="[https://img.shields.io/badge/UNINTER-Engenharia%20de%20Software-003366?style=for-the-badge](https://img.shields.io/badge/UNINTER-Engenharia%20de%20Software-003366?style=for-the-badge)" alt="UNINTER" />
-  <img src="[https://img.shields.io/badge/Status-Personalizado-orange?style=for-the-badge](https://img.shields.io/badge/Status-Personalizado-orange?style=for-the-badge)" alt="Status" />
 </p>
 
 <p>
